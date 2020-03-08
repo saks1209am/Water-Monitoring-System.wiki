@@ -5,5 +5,9 @@ Welcome to the Water-Monitoring-System wiki! It is an IOT based Liquid Level Mon
 To know more about the project, you can view the demo [here](https://vinitshahdeo.github.io/Water-Monitoring-System/src/home.html)
 
 # Goals
-* To reduce wastage of water across the city
-* To provide better water supply to the people
+* To reduce wastage of water across the city.
+* To provide better water supply to the people.
+* Save Water, Save Life.
+
+
+        
