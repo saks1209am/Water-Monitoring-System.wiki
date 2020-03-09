@@ -1,4 +1,4 @@
-1.  Fork this repository
+1. Fork this repository
 2. Clone the forked repository.
    
    `git clone https://github.com/<your-github-username>/Water-Monitoring-System`
