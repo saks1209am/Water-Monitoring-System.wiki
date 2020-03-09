@@ -12,7 +12,7 @@
 ## Meet the Team
 * [Our Team](https://github.com/minolipvartak/Water-Monitoring-System/wiki#team)
 
-### Useful Resources
+## Useful Resources
 * [Resources ](https://github.com/minolipvartak/Water-Monitoring-System/wiki#useful-resources)
 
 
