@@ -1,4 +1,4 @@
-The water monitoring system is an IoT based autonomous device which helps us to reduce the wastage of water by preventing its overflow. It can be implemented with the use of the following steps:
+The water monitoring system is an IoT based autonomous device which helps us to reduce the wastage of water by preventing its overflow. It can be implemented with the use of the following steps: 
 
 * The ultrasonic sensors will be installed on the water tank with the help of which we can measure liquid level container depth.
 * The water level data can be seen on the thinkspeak server.
